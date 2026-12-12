@@ -1,5 +1,5 @@
-
-const HOUSE_MAPS_LINK = "https://maps.app.goo.gl/RJqEjQtMvjrRzxb39";
+﻿
+const HOUSE_LOCATION = "Gouri Shankar Sadan, Lakhimpur";
 
 
 const ROUTES = [
@@ -12,11 +12,14 @@ const ROUTES = [
 const FAMILY_PHONE = "";
 
 const directionsUrl = (origin) =>
-  `https://www.google.com/maps/dir/?api=1&origin=${encodeURIComponent(origin)}&destination=${encodeURIComponent(HOUSE_MAPS_LINK)}&travelmode=driving`;
+  `https://www.google.com/maps/dir/?api=1&origin=${encodeURIComponent(origin)}&destination=${encodeURIComponent(HOUSE_LOCATION)}&travelmode=driving`;
+
+const locationSearchUrl =
+  `https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(HOUSE_LOCATION)}`;
 
 ["heroMap", "locationMap", "bigMap"].forEach(id => {
   const link = document.getElementById(id);
-  link.href = HOUSE_MAPS_LINK;
+  link.href = locationSearchUrl;
 });
 
 const grid = document.getElementById("routeGrid");
@@ -27,7 +30,7 @@ ROUTES.forEach((route, index) => {
     <span class="route-number">ROUTE 0${index + 1}</span>
     <h3>${route.title}</h3>
     <p>${route.note}</p>
-    <a href="${directionsUrl(route.origin)}" target="_blank" rel="noopener">VIEW DIRECTIONS <span>↗</span></a>
+    <a href="${directionsUrl(route.origin)}" target="_blank" rel="noopener">VIEW DIRECTIONS <span>&#8599;</span></a>
   `;
   grid.appendChild(card);
 });
