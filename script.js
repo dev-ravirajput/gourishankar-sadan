@@ -3,9 +3,9 @@ const HOUSE_LOCATION = "Gouri Shankar Sadan, Lakhimpur";
 
 
 const ROUTES = [
-  { title: "From the railway station", note: "Add the station name and any useful local landmark.", origin: "Railway Station Lakhimpur" },
-  { title: "From the bus stand", note: "Add the bus stand name and the easiest approach road.", origin: "UPSRTC Bus Station" },
-  { title: "From the main city", note: "Add the city or chowk visitors are likely to recognise.", origin: "Lakhimpur" }
+  { title: "From Lakhimpur railway station", note: "Get driving directions from Lakhimpur railway station to Gouri Shankar Sadan.", origin: "Lakhimpur Railway Station, Uttar Pradesh" },
+  { title: "From Lakhimpur bus stand", note: "Get driving directions from the UPSRTC bus station to Gouri Shankar Sadan.", origin: "UPSRTC Bus Station, Lakhimpur" },
+  { title: "From central Lakhimpur", note: "Get driving directions from central Lakhimpur to Gouri Shankar Sadan.", origin: "Lakhimpur, Uttar Pradesh" }
 ];
 
 
