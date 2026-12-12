@@ -1,0 +1,81 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#173d32">
+  <meta name="description" content="House location, directions and visitor information.">
+  <title>Our Home | Find Your Way</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="topbar">
+    <a class="brand" href="#home"><span class="brand-mark">⌂</span><span>OUR HOME<small>VISITOR GUIDE</small></span></a>
+    <a class="top-link" href="#directions">How to reach us <span>↗</span></a>
+  </header>
+
+  <main>
+    <section class="hero" id="home">
+      <img class="hero-photo" src="assets/house-front.jpg" alt="Front view of our home">
+      <div class="hero-shade"></div>
+      <div class="hero-content">
+        <p class="eyebrow"><span></span> YOU ARE WARMLY WELCOME</p>
+        <h1>A place to feel<br><em>at home.</em></h1>
+        <p class="hero-copy">Planning a visit? Here's a simple guide to help you find our home without any hassle.</p>
+        <a class="primary-btn" id="heroMap" href="#" target="_blank" rel="noopener">Open location in Google Maps <span>↗</span></a>
+      </div>
+      <div class="hero-note"><span class="note-line"></span><span>YOUR DESTINATION</span><strong>Our Family Home</strong></div>
+    </section>
+
+    <section class="intro section-wrap">
+      <div>
+        <p class="eyebrow dark">A LITTLE ABOUT THE PLACE</p>
+        <h2>Easy to find.<br><em>Happy to welcome you.</em></h2>
+      </div>
+      <p class="intro-copy">Whether you're visiting for the first time or coming back again, use the map pin and the route guide below to reach us. If you need help along the way, please get in touch with the family.</p>
+    </section>
+
+    <section class="location-card section-wrap">
+      <div class="location-icon">⌖</div>
+      <div class="location-text"><span class="eyebrow dark">HOUSE LOCATION</span><h3>Our Home</h3><p>Tap below to view the exact pinned location and start navigation.</p></div>
+      <a class="outline-btn" id="locationMap" href="#" target="_blank" rel="noopener">View on Google Maps <span>↗</span></a>
+    </section>
+
+    <section class="directions section-wrap" id="directions">
+      <div class="section-heading">
+        <div><p class="eyebrow dark">GETTING HERE</p><h2>Choose your <em>route.</em></h2></div>
+        <p>Pick your starting point to open directions in Google Maps. Routes can be customised for your journey.</p>
+      </div>
+      <div class="route-grid" id="routeGrid"></div>
+      <p class="route-tip"><span>ⓘ</span> Google Maps will choose a suitable route based on your current location and traffic conditions.</p>
+    </section>
+
+    <section class="map-band">
+      <div class="map-inner">
+        <div><p class="eyebrow">NO WRONG TURNS</p><h2>Let Google Maps<br><em>guide the way.</em></h2><p>Open the saved house pin, choose Directions, and follow the live navigation.</p></div>
+        <a class="light-btn" id="bigMap" href="#" target="_blank" rel="noopener">Get directions <span>↗</span></a>
+      </div>
+    </section>
+
+    <section class="gallery section-wrap">
+      <div class="section-heading"><div><p class="eyebrow dark">A GLIMPSE OF HOME</p><h2>Our <em>place.</em></h2></div><p>A familiar landmark to help you recognise the destination when you arrive.</p></div>
+      <div class="gallery-grid">
+        <figure class="gallery-main"><img src="assets/house-front.jpg" alt="Exterior of the house"><figcaption>THE HOUSE</figcaption></figure>
+        <figure class="gallery-side family-photo"><img src="assets/family.jpg" alt="Family group portrait with faces blurred for privacy"><figcaption>THE FAMILY · FACES BLURRED FOR PRIVACY</figcaption></figure>
+        <figure class="gallery-side family-head"><img src="assets/family-head.jpeg" alt="Portrait of the family head"><figcaption>FAMILY HEAD</figcaption></figure>
+      </div>
+    </section>
+
+    <section class="help section-wrap">
+      <div class="help-symbol">✦</div><div><p class="eyebrow dark">NEED A LITTLE HELP?</p><h2>We're just a call away.</h2><p>Call or message the family if you need help finding the house.</p></div>
+      <a class="outline-btn" id="contactBtn" href="#">Contact family</a>
+    </section>
+  </main>
+
+  <footer><a class="brand footer-brand" href="#home"><span class="brand-mark">⌂</span><span>OUR HOME<small>VISITOR GUIDE</small></span></a><p>Made with warmth, for everyone finding their way home.</p><a href="#home" class="back-top">BACK TO TOP ↑</a></footer>
+  <script src="script.js"></script>
+</body>
+</html>
